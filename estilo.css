@@ -15,8 +15,9 @@ h2{margin:0;text-align:center;font-size:23px;line-height:1.3;font-weight:700;tex
 .refs{flex:1;display:flex;flex-wrap:wrap;justify-content:center;align-content:center;gap:4px 26px;margin:0;padding:4px 6px;list-style:none}
 .refs button{all:unset;position:relative;top:var(--j);display:block;padding:8px 5px;border-radius:8px;font-weight:600;font-size:18px;line-height:1.15;text-align:center;overflow-wrap:anywhere;text-shadow:var(--o);cursor:pointer}
 .refs button:hover{background:#0007}
-.mapa{display:block;width:max-content;max-width:100%;margin:0 auto 12px;padding:8px 18px;border-radius:22px;background:#0b2a45d9;color:#fff;font-weight:600;text-decoration:none}
-.mapa:hover{background:#0b2a45}
+.nav{display:flex;justify-content:center;gap:8px;padding:12px 16px 0}
+.nav a{display:flex;align-items:center;min-height:44px;padding:0 20px;border-radius:22px;background:#0b2a45d9;color:#fff;font-weight:600;text-decoration:none}
+.nav a:hover{background:#0b2a45}.nav a[aria-current]{background:#fff;color:#0b2a45}.nav a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .refs button:focus-visible,dialog button:focus-visible{outline:3px solid #fff;outline-offset:1px}
 section>img{width:clamp(76px,16cqw,190px);height:100%;min-height:150px;object-fit:cover;border-left:3px solid #0b0b1c}
 dialog{width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:22px;border:0;border-radius:16px;background:#0c2a44;color:#fff;box-shadow:0 20px 60px #000a}

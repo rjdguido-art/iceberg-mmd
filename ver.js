@@ -18,7 +18,6 @@ D.niveles.forEach((v,i)=>{
 });
 if(todas.length)$('clave').replaceChildren(...[...cats].map(([c,k])=>{const e=mk('span',c);e.style.color=k;return e}));
 else $('clave').textContent='Todavía lo estamos armando';
-try{if(localStorage.getItem('mapa-mmd-clave')){const m=mk('a','Ver el mapa de referencias');m.className='mapa';m.href='mapa/';$('clave').after(m)}}catch{}   // solo le sale a quien ya abrio el mapa con el link
 function abrir(k){
   n=(k+todas.length)%todas.length;const r=todas[n];
   $('ft').textContent=r.t;$('ft').style.color=r.color;$('fd').textContent=r.d||'';$('fd').hidden=!r.d;
