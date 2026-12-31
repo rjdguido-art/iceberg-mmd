@@ -6,12 +6,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <link rel="icon" href="../icono.png">
-<link rel="stylesheet" href="../estilo.css">
-<link rel="stylesheet" href="mapa.css">
+<link rel="stylesheet" href="../estilo.css?v=3">
+<link rel="stylesheet" href="mapa.css?v=3">
 </head>
 <body>
 <canvas id="lienzo" aria-label="Mapa de referencias. Usá la búsqueda o la lista de personas para recorrerlo con el teclado."></canvas>
 
+<nav class="nav" aria-label="Páginas"><a href="../">Iceberg</a><a href="./" aria-current="page">Mapa</a></nav>
 <button id="abrir" class="bot" aria-expanded="true" aria-controls="panel">Ocultar panel</button>
 <aside id="panel" aria-label="Búsqueda y filtros">
 <h1>Mapa de MMD</h1>
@@ -31,7 +32,6 @@
 <h2><label for="aire">Separación</label></h2>
 <input id="aire" type="range" min="50" max="200" step="5" value="100">
 <div class="fila"><button id="centrar" class="bot">Centrar</button><button id="limpiar" class="bot">Quitar filtros</button></div>
-<p><a href="../">Ver el iceberg</a></p>
 </div>
 </aside>
 
@@ -42,13 +42,13 @@
 
 <form id="puerta" hidden>
 <h1>Mapa de MMD</h1>
-<p>Este mapa es solo para la gente del server. Abrilo con el link completo, o pegalo aquí.</p>
+<p>Este mapa es solo para la gente del server. Abrilo con el link completo que está en el server, o pegalo aquí. Solo hace falta una vez en cada teléfono o compu.</p>
 <input id="llave" aria-label="Link o clave" autocomplete="off" spellcheck="false">
 <p id="mal" role="alert"></p>
 <button class="bot rojo">Entrar</button>
 </form>
 
 <script src="datos.js"></script>
-<script src="mapa.js"></script>
+<script src="mapa.js?v=3"></script>
 </body>
 </html>

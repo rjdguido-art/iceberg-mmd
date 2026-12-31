@@ -6,7 +6,10 @@ body{background:#110c0d;color:#f0e6e0;font-size:16px;overflow:hidden}
 .bot:hover{background:#2e2021}
 .rojo{background:#d92b1c;border-color:#d92b1c;color:#fff}.rojo:hover{background:#b92115}
 :focus-visible{outline:3px solid #ff9a6b;outline-offset:2px}
-#abrir{position:fixed;left:12px;top:12px;z-index:3}
+body>.nav{position:fixed;left:12px;top:12px;z-index:10;padding:0;gap:6px}
+body>.nav a{min-height:40px;padding:0 14px;border-radius:10px;border:1px solid #4a3435;background:#1f1617;font-weight:500}
+body>.nav a:hover{background:#2e2021}body>.nav a[aria-current]{background:#f0e6e0;border-color:#f0e6e0;color:#1f1617}
+#abrir{position:fixed;left:178px;top:12px;z-index:3}
 #panel{position:fixed;left:12px;top:62px;bottom:12px;width:300px;overflow-y:auto;padding:14px 16px 18px;border:1px solid #3a2829;border-radius:14px;background:#1a1314f2;z-index:2;overscroll-behavior:contain}
 body.solo #panel{display:none}
 #panel h1,#puerta h1{margin:0 0 10px;padding:0;text-align:left;font-size:24px;text-shadow:none}
