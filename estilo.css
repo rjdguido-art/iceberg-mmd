@@ -29,4 +29,4 @@ dialog p{margin:0 0 14px;overflow-wrap:anywhere}
 .botones button{min-height:44px;padding:0 16px;border:1px solid #3a6d92;border-radius:10px;background:none;color:#fff;font:inherit;font-weight:500;cursor:pointer}
 .botones button:hover{background:#174365}
 .botones #cerrar{margin-left:auto;background:#d92b1c;border-color:#d92b1c}
-@media(max-width:620px){.refs{gap:2px 14px}.refs button{font-size:16px}h2{font-size:20px}}
+@media(max-width:620px){.refs{gap:2px 14px}.refs button{font-size:16px}h2{font-size:20px}section>img{width:92px;min-height:0;object-fit:contain;background:#05060c}}
