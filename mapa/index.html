@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Mapa de MMD</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../icono.png">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="mapa.css">
+</head>
+<body>
+<canvas id="lienzo" aria-label="Mapa de referencias. Usá la búsqueda o la lista de personas para recorrerlo con el teclado."></canvas>
+
+<button id="abrir" class="bot" aria-expanded="true" aria-controls="panel">Ocultar panel</button>
+<aside id="panel" aria-label="Búsqueda y filtros">
+<h1>Mapa de MMD</h1>
+<div class="busca"><input id="q" type="search" placeholder="Buscar referencia o persona" aria-label="Buscar referencia o persona" autocomplete="off"></div>
+<p id="cuenta" role="status"></p>
+<ul id="res" hidden></ul>
+<div id="filtros">
+<h2>Quién la dijo primero</h2>
+<div id="gente"></div>
+<h2>Categoría</h2>
+<div id="cats"></div>
+<h2><label for="min">Mínimo de menciones</label> <output id="mino">todas</output></h2>
+<input id="min" type="range" min="0" max="6" step="1" value="0">
+<label class="chk"><input id="lazos" type="checkbox" checked>Unir también a quién mencionan</label>
+<label class="chk"><input id="nombres" type="checkbox">Mostrar siempre los nombres</label>
+<label class="chk"><input id="flota" type="checkbox" checked>Que floten</label>
+<h2><label for="aire">Separación</label></h2>
+<input id="aire" type="range" min="50" max="200" step="5" value="100">
+<div class="fila"><button id="centrar" class="bot">Centrar</button><button id="limpiar" class="bot">Quitar filtros</button></div>
+<p><a href="../">Ver el iceberg</a></p>
+</div>
+</aside>
+
+<section id="ficha" hidden aria-live="polite">
+<button id="cerrar" class="bot" aria-label="Cerrar">✕</button>
+<div id="cuerpo"></div>
+</section>
+
+<form id="puerta" hidden>
+<h1>Mapa de MMD</h1>
+<p>Este mapa es solo para la gente del server. Abrilo con el link completo, o pegalo aquí.</p>
+<input id="llave" aria-label="Link o clave" autocomplete="off" spellcheck="false">
+<p id="mal" role="alert"></p>
+<button class="bot rojo">Entrar</button>
+</form>
+
+<script src="datos.js"></script>
+<script src="mapa.js"></script>
+</body>
+</html>
