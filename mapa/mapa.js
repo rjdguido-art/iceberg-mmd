@@ -1,25 +1,13 @@
-// Mapa de referencias tipo grafo. Los datos vienen cifrados en datos.js y se abren con la clave del link.
+// Mapa de referencias tipo grafo. Los datos vienen en datos.js.
 {
 const $=i=>document.getElementById(i),mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const COL={'Gente':'#f4ece6','Frases':'#ffe14d','El server':'#6fe3f5','Nicaragua Twt':'#ff8fd6','Momentos':'#86ee74','Elecciones y peleas':'#ffb04d','Emojis':'#c3adff','Deacapoints':'#ff8a78'};
-const color=c=>COL[c]||'#cfd8dc',KEY='mapa-mmd-clave',calma=matchMedia('(prefers-reduced-motion: reduce)');
+const color=c=>COL[c]||'#cfd8dc',calma=matchMedia('(prefers-reduced-motion: reduce)');
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),veces=n=>n==null?'':n+(n===1?' vez':' veces');
 const MIN=[0,2,5,10,20,50,100];
 
-// ---------- entrar ----------
-const b64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
-async function abrir(k){
-  const key=await crypto.subtle.importKey('raw',b64(k),'AES-GCM',false,['decrypt']);
-  return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(MAPA.iv)},key,b64(MAPA.ct))));
-}
-const sacar=s=>(s.trim().split('#').pop().match(/[\w-]{22}/)||[''])[0];
-async function entrar(k,avisa){
-  if(k)try{const d=await abrir(k);try{localStorage.setItem(KEY,k)}catch{}$('puerta').hidden=true;armar(d);return}catch{}
-  $('puerta').hidden=false;$('panel').hidden=$('abrir').hidden=true;if(avisa)$('mal').textContent='Esa clave no abre el mapa. Pedí el link completo en el server.';
-}
-$('puerta').onsubmit=e=>{e.preventDefault();entrar(sacar($('llave').value),true)};
-let guardada='';try{guardada=localStorage.getItem(KEY)||''}catch{}
-entrar(sacar(location.hash)||guardada,false);
+if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+armar(MAPA);
 
 // ---------- mapa ----------
 function armar(D){
