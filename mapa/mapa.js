@@ -1,7 +1,7 @@
 // Mapa de referencias tipo grafo. Los datos vienen en datos.js.
 {
 const $=i=>document.getElementById(i),mk=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-const COL={'Gente':'#f4ece6','Frases':'#ffe14d','El server':'#6fe3f5','Nicaragua Twt':'#ff8fd6','Momentos':'#86ee74','Elecciones y peleas':'#ffb04d','Emojis':'#c3adff','Deacapoints':'#ff8a78'};
+const COL={'Gente':'#f4ece6','Frases':'#ffe14d','El server':'#6fe3f5','Nicaragua Twt':'#ff8fd6','Momentos':'#86ee74','Elecciones y peleas':'#ffb04d','Emojis':'#c3adff','Deacapoints':'#ff8a78','Nuevas':'#b8ffd9'};
 const color=c=>COL[c]||'#cfd8dc',calma=matchMedia('(prefers-reduced-motion: reduce)');
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),veces=n=>n==null?'':n+(n===1?' vez':' veces');
 const MIN=[0,2,5,10,20,50,100];
